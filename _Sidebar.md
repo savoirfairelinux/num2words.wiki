@@ -1,0 +1,1 @@
+pip install -U "openphonemizer @ git+https://github.com/NeuralVox/OpenPhonemizer"
